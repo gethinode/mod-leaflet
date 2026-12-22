@@ -13,6 +13,9 @@ title = 'Test site for mod-leaflet'
     source = "dist"
     target = "static"
   [[module.imports.mounts]]
+    source = "dist/images"
+    target = "assets/css/images"
+  [[module.imports.mounts]]
     source = "static"
     target = "static"
   [[module.imports.mounts]]

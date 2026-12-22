@@ -14,3 +14,7 @@ github.com/gethinode/mod-utils/v6 v6.0.1 h1:EnmMHjqnI/xyHPXFj1SdRLfVxNunJcKLGVtS
 github.com/gethinode/mod-utils/v6 v6.0.1/go.mod h1:E5tO9w3VKaidJpu1nI8zAKmh0bddFHOIIQnudAaXQTs=
 github.com/gethinode/mod-utils/v6 v6.5.0 h1:NdeITAfjt2ah9OHt0Nuu6F+STlC0bO9oHaFl8Agi2rk=
 github.com/gethinode/mod-utils/v6 v6.5.0/go.mod h1:E5tO9w3VKaidJpu1nI8zAKmh0bddFHOIIQnudAaXQTs=
+github.com/gethinode/mod-utils/v6 v6.19.4-0.20261220110055-c940d4405099 h1:a2qZUaeVDJpTbf7o4uC5pxbSku+H48+P5cu/NT8VdEI=
+github.com/gethinode/mod-utils/v6 v6.19.4-0.20261220110055-c940d4405099/go.mod h1:E5tO9w3VKaidJpu1nI8zAKmh0bddFHOIIQnudAaXQTs=
+github.com/gethinode/mod-utils/v6 v6.20.0 h1:ecyQwYRiQ+zebY2A2qHFsIxarzACZRtaB7TcuCEXUNo=
+github.com/gethinode/mod-utils/v6 v6.20.0/go.mod h1:E5tO9w3VKaidJpu1nI8zAKmh0bddFHOIIQnudAaXQTs=

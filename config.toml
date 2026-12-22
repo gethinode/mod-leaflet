@@ -13,7 +13,7 @@
     target = "assets/scss/leaflet-vendor.scss"
   [[module.mounts]]
     source = "dist/images"
-    target = "static/css/images"
+    target = "assets/css/images"
   [[module.mounts]]
     source = 'layouts'
     target = 'layouts'
