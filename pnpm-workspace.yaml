@@ -13,6 +13,10 @@ minimumReleaseAgeExclude:
 # Drop each override once the upstream dependency ranges resolve patched
 # versions without assistance.
 overrides:
+  cross-spawn@7: "^7.1.1"
+  glob@14: "^14.0.6"
+  hugo-extended>tar: "^8.0.2"
+  minimatch@11: "^11.0.10"
   adm-zip: ">=0.6.1"
 
 # Select standard Hugo archives from 0.170.0 and Extended archives for older Hugo.
